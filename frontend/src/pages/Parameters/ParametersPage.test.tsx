@@ -28,7 +28,6 @@ describe('ParametersPage', () => {
       expect(screen.getByLabelText(/Caducidad de noticias/i)).toHaveValue(30);
     });
 
-    expect(screen.getByLabelText(/Mínimo de noticias por región/i)).toBeDisabled();
     expect(screen.getByText('Sin cambios')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Guardar parámetros' })).toBeDisabled();
     expect(screen.getByRole('button', { name: 'Descartar' })).toBeDisabled();

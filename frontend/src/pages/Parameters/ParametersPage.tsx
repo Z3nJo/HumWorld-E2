@@ -96,7 +96,6 @@ export const ParametersPage = () => {
             <ConfigCards
               captureMinutes={draftConfig.capturePeriodicityMinutes}
               expirationDays={draftConfig.newsExpirationDays}
-              humorMinimumNewsAggregation={draftConfig.humorMinimumNewsAggregation}
               onChangeCaptureMinutes={setCapturePeriodicityMinutes}
               onChangeExpirationDays={setNewsExpirationDays}
               errors={formErrors}

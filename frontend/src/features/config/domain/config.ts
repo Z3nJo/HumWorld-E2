@@ -1,7 +1,6 @@
 export interface RuntimeConfig {
   capturePeriodicityMinutes: number;
   newsExpirationDays: number;
-  humorMinimumNewsAggregation?: number;
 }
 
 export interface ConfigFormErrors {
