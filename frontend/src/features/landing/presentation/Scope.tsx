@@ -20,7 +20,6 @@ const LISTS = [
       'No hace web scraping ni lee el cuerpo completo de los artículos.',
       'No evalúa noticias en otros idiomas.',
       'No mide la opinión de las personas ni detecta ironía o contexto.',
-      'No tiene autenticación: es un prototipo académico, sin cuentas de usuario.',
     ],
   },
 ];
