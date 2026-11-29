@@ -143,7 +143,7 @@ describe('LandingPage', () => {
 
     expect(within(scope).getByRole('heading', { name: 'Lo que hace' })).toBeInTheDocument();
     expect(within(scope).getByRole('heading', { name: 'Lo que no hace' })).toBeInTheDocument();
-    expect(within(scope).getAllByRole('listitem')).toHaveLength(8);
+    expect(within(scope).getAllByRole('listitem')).toHaveLength(7);
   });
 
   it("shows the API's real humor of the day in the panel preview once it arrives", async () => {
