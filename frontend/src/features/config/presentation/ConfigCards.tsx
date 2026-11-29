@@ -3,7 +3,6 @@ import type { ConfigFormErrors } from '../domain/config';
 interface ConfigCardsProps {
   captureMinutes: number;
   expirationDays: number;
-  humorMinimumNewsAggregation?: number;
   onChangeCaptureMinutes: (value: number) => void;
   onChangeExpirationDays: (value: number) => void;
   errors: ConfigFormErrors;
@@ -16,7 +15,6 @@ interface ConfigCardsProps {
 export const ConfigCards = ({
   captureMinutes,
   expirationDays,
-  humorMinimumNewsAggregation,
   onChangeCaptureMinutes,
   onChangeExpirationDays,
   errors,
@@ -88,34 +86,6 @@ export const ConfigCards = ({
             {purgeHint && <span className="help">{purgeHint}</span>}
           </div>
         )}
-      </div>
-    </div>
-
-    <div className="card">
-      <div className="ch">
-        <h2>
-          Agregación del humor <span className="prop">PROPUESTA</span>
-        </h2>
-        <small>humor.minimo_noticias_agregacion</small>
-      </div>
-      <div className="cb config-fields">
-        <label className="f" style={{ maxWidth: '380px' }}>
-          Mínimo de noticias por región
-          <span className="row" style={{ gap: '8px', flexWrap: 'nowrap' }}>
-            <input
-              className="params-inp mono"
-              style={{ width: '120px' }}
-              type="number"
-              value={humorMinimumNewsAggregation ?? 3}
-              disabled
-              aria-label="Mínimo de noticias por región"
-            />
-            <span className="help">noticias</span>
-          </span>
-          <span className="help">
-            Requiere soporte del backend para editarse y guardarse. Por debajo de este número el humor regional se marca como provisional.
-          </span>
-        </label>
       </div>
     </div>
   </div>

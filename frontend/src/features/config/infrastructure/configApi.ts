@@ -6,8 +6,6 @@ export function mapConfigFromDto(dto: ConfigResponseDto): RuntimeConfig {
   return {
     capturePeriodicityMinutes: dto.captura_periodicidad_minutos,
     newsExpirationDays: dto.noticias_caducidad_dias,
-    humorMinimumNewsAggregation:
-      dto.humor_minimo_noticias_agregacion ?? dto.humor?.minimo_noticias_agregacion,
   };
 }
 
