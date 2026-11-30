@@ -148,7 +148,7 @@ Códigos de respuesta: `200`, `201`, `204`, `400`, `401`, `404`, `500`, `503`.
 | [`docs/adr/ADR-004`](docs/adr/ADR-004-arquitectura-interna-frontend.md) | Organización interna del frontend por funcionalidad |
 | [`docs/uml/MOD-01`](docs/uml/MOD-01-modelo-er-inicial.md) | Modelo E/R preliminar: entidades, relaciones e integridad |
 | [`docs/uml/UML-01`](docs/uml/UML-01-casos-de-uso.md) | Diagrama de casos de uso: actores, casos de uso y endpoints |
-| [`docs/uml/UML-02`](docs/uml/UML-02-diagrama-componentes.md) | Diagrama de componentes: frontend, capas del backend, scheduler y PostgreSQL |
+| [`docs/uml/UML-02`](docs/uml/UML-02-diagrama-componentes.md) | Diagrama de componentes en PNG editable con draw.io: presentación, lógica de negocio, modelo y servicios externos |
 | [`docs/openapi/openapi.yaml`](docs/openapi/openapi.yaml) | Contrato OpenAPI de la API REST, exportado desde la aplicación |
 | [`docs/operations/postgresql-credentials.md`](docs/operations/postgresql-credentials.md) | Generación, uso y rotación de las credenciales de PostgreSQL |
 | [`docs/operations/clerk-authentication.md`](docs/operations/clerk-authentication.md) | Configuración de las instancias administrativas Clerk en Development y Production |
